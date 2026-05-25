@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>My Profile</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Arial",sans-serif;
+            background: grey;
+        }
+
+        .header {
+            background: white;
+            color:aliceblue;
+            padding: 15px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .card {
+    background-color: purple;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    
+    box-shadow: 0 0 10px pink,
+                0 0 20px pink,
+                0 0 40px pink;
+  border-radius: 20px;
+          
+        }
+
+        .profile {
+            text-align: center;
+        }
+
+        .profile img {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            background: pink;
+            background-image: url('WhatsApp Image 2026-05-11 at 10.45.58.jpeg');
+            background-size: cover;
+        }
+
+        .btn {
+            margin-top: 10px;
+        }
+
+        .btn button {
+            padding: 8px 12px;
+            border: none;
+            border-radius: 5px;
+            background: lightgreen;
+            color: white;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        .progress {
+            background: lightgray;
+            border-radius: 10px;
+            margin: 10px 0;
+        }
+
+        .progress-bar {
+            height: 10px;
+            background: pink;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">My Profile</div>
+
+<div class="container">
+
+
+    <div class="card profile">
+        <img src="c:\Users\AN NUR-029\Downloads\WhatsApp Image 2026-05-11 at 11.44.24.jpeg" alt="">
+        <h3>Zalika Afarin Azura</h3>
+        <p>SMK An Nur</p>
+        <p>Depok</p>
+        <div class="btn">
+            <button>Follow</button>
+            <button>Message</button>
+        </div>
+    </div>
+
+  
+    <div class="card">
+        <h3>Data Diri</h3>
+        <p>Full Name: zalika afarin azura</p>
+        <p>Email: zalika@gmail.com</p>
+        <p>Phone: 081359772834</p>
+        <p>Address: Depok</p>
+    </div>
+
+    
+    <div class="card">
+        <h3>Social Media</h3>
+        <p>Website: likaramoy.com</p>
+        <p>Instagram: @likascc</p>
+    </div>
+
+  
+    <div class="card">
+        <h3>Project</h3>
+
+        <p>HTML</p>
+        <div class="progress">
+            <div class="progress-bar" style="width: 100%;"></div>
+        </div>
+        <p>CSS</p>
+        <div class="progress">
+          <div class="progress-bar" style="width:85%;"></div>
+        </div>
+
+        <p>JavaScript</p>
+        <div class="progress">
+            <div class="progress-bar" style="width: 80%;"></div>
+        </div>
+
+</div>
+
+</body>
+</html>
