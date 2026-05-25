@@ -1,0 +1,2 @@
+# tugas-bumirna
+punya zalika
